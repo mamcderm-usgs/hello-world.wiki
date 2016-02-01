@@ -30,17 +30,6 @@ The project requires the following JNDI variables in the context.xml. Example va
 * Select data to download and set transformation options.
 * Download data directly with URL saved from previous inquiry (optional).
 
-## GeoServer Service  
-This service is called for mapping functions.  
-http://\<URL to Application\>/beaches-geoserver/web/  
-example  
-http://cida.usgs.gov/enddat/geo/wfs?service=WFS&version=1.1.0&request=GetCapabilities
-
-This service is called to get map tiles.  
-http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/?/?/?  
-example  
-http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/3/3/1
-
 ## ENDDAT_WEB Web Services  
 These services are part of enddat_web project and are called by the Javascript client.  These services are all proxy services except for the Date Service.
 
@@ -115,9 +104,9 @@ http://\<URL to Application\>/radar/*
 * example: 
 
 http://\<URL to Application\>/geo/*
-* use:  Something to do with shapefile...
+* use:  Called for mapping functions
 * proxy url:  http://\<URL to Application\>/beaches-geoserver/
-* example: 
+* example:  http://cida.usgs.gov/enddat/geo/wfs?service=WFS&version=1.1.0&request=GetCapabilities
 
 http://\<URL to Application\>/geoupload/*
 * use:  Upload shapefile for radar-indicated rain data
@@ -142,6 +131,10 @@ http://\<URL to Application\>/enddat-services/model/*
 ## External Web Services
 These are services external to enddat_web and enddat-services that are called to get data about a project area, as well as, data for the selected project.  These services are listed under the “proxy url” label within the “ENDDAT_WEB Web Services” section.  
 
+Additionally, this service is called to get map tiles.  
+http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/?/?/?  
+example  
+http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/3/3/1
+
 ## User Documentation
 http://cida.usgs.gov/enddat/UserGuide.jsp
-
