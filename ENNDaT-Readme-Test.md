@@ -58,66 +58,86 @@ http://\<URL to Application\>/precip15
 * use:  To get 15 minute precip data from radar indicated rain models
 * proxy url:  http://gis.ncdc.noaa.gov/webservices/cdo/precip15/MapServer/WFSServer
 *example: 
-http://<URL to Application>/precipHR
+
+http://\<URL to Application\>/precipHR
 * use:  To get hourly precipitation from radar
 * proxy url:  http://gis.ncdc.noaa.gov/webservices/cdo/preciphr/MapServer/WFSServer
-* example:  http://<URL to Application>/debug/proxy/*
+* example:  
+
+http://\<URL to Application\>/debug/proxy/*
 * use:  ???
 * proxy url:  http://internal.cida.usgs.gov/glri/glos_portal_dev/debug/
-* example:  http://<URL to Application>/gdp/*
+* example:  
+
+http://\<URL to Application\>/gdp/*
 * use:  Geo Data Portal
 * proxy url:  http://cida.usgs.gov/gdp/process/
 * example: 
-http://<URL to Application>/dv
+
+http://\<URL to Application\>/dv
 * used for:  to get NWIS daily values
 * proxy url:  http://webvastage6.er.usgs.gov/ogc-swie/dv/sos
 * example:  
-http://<URL to Application>/waterService/*
+
+http://\<URL to Application\>/waterService/*
 * use:  NWISWeb query to find sites within a bounding area
 * proxy url:  http://waterservices.usgs.gov/nwis/site/
 * example:  http://cida.usgs.gov/enddat/waterService/?format=rdb&bBox=-105.415605,39.489254,-105.227883,39.633977&outputDataTypeCd=iv,dv&hasDataTypeCd=iv,dv&siteType=OC,LK,ST,SP,AS,AT
-http://<URL to Application>/pcmodes
+
+http://\<URL to Application\>/pcmodes
 * use:  To get list of NWIS parameter codes
 * proxy url:  http://nwis.waterdata.usgs.gov/nwis/pmcodes/pmcodes
 * example:  http://cida.usgs.gov/enddat/pmcodes?radio_pm_search=param_group&pm_group=Physical&format=rdb&show=parameter_nm
-http://<URL to Application>/stcodes
+
+http://\<URL to Application\>/stcodes
 * use:  To get list of NWIS statistic codes
 * proxy url:  http://help.waterdata.usgs.gov/code/stat_code_query?fmt=rdb
 * example:  http://cida.usgs.gov/enddat/stcodes?read_file=stat&format=rdb
-http://<URL to Application>/bouy
+
+http://\<URL to Application\>/bouy
 * use:  National Bouy data set (needs to be setup)
 * proxy url:  http://sdf.ndbc.noaa.gov/sos/server.php
 * example: 
-http://<URL to Application>/qw/*
+
+http://\<URL to Application\>/qw/*
 * use:  Water Quality Portal
 * proxy url:  http://www.waterqualitydata.us/
 * example:  http://cida.usgs.gov/enddat/qw/Station/search?north=&west=&east=&south=&within=5&lat=39.5616159&long=-105.321744&sampleMedia=Water&countrycode=US&siteType=Estuary%3BLake%2C+Reservoir%2C+Impoundment%3BAggregate+surface-water-use%3BStream%3BSpring&providers=NWIS&mimeType=xml
-http://<URL to Application>/OPeNDAP/*
+
+http://\<URL to Application\>/OPeNDAP/*
 * use:  Great Lakes Coastal Forecasting System (GLCFS)
 * proxy url:  http://tds.glos.us/thredds/dodsC/glos/glcfs/
 * example:  http://cida.usgs.gov/enddat/OPeNDAP/archivecurrent/michigan/ncfmrc-2d/Lake_Michigan_-_Nowcast_-_2D_-_Current_Year_best.ncd.dds
-http://<URL to Application>/radar/*
+
+http://<\URL to Application\>/radar/*
 * use:  rain?  real-time vs historic?
 * proxy url:  http://cida.usgs.gov/thredds/
 * example: 
-http://<URL to Application>/geo/*
+
+http://\<URL to Application\>/geo/*
 * use:  Something to do with shapefile...
 * proxy url:  http://localhost:8080/beaches-geoserver/
 * example: 
-http://<URL to Application>/geoupload/*
+
+http://\<URL to Application\>/geoupload/*
 * use:  Upload shapefile for radar-indicated rain data
 * proxy url:  http://localhost:8080/beaches-geoserver/
 * example: 
-http://<URL to Application>/a/service/data/*
+
+http://\<URL to Application\>/a/service/data/*
 * use:  Date Service to handle date formatting and conversion.
 * example: 
 
 ## ENDDAT-SERVICES Web Services
-These services are part of the enddat-services project and loosely coupled with enddat-webapp.   http://<URL to Application>/enddat-services/
-http://<URL to Application>/enddat-services/execute/*
-http://<URL to Application>/enddat-services/async/*
-http://<URL to Application>/enddat-services/retrieve/*
-http://<URL to Application>/enddat-services/model/*
+These services are part of the enddat-services project and loosely coupled with enddat-webapp.   
+
+http://\<URL to Application\>/enddat-services/execute/*
+
+http://\<URL to Application\>/enddat-services/async/*
+
+http://\<URL to Application\>/enddat-services/retrieve/*
+
+http://\<URL to Application\>/enddat-services/model/*
 
 ## External Web Services
 These are services external to enddat-webapp and enddat-services that are called to get data about a project area, as well as, data for the selected project.  These services are listed under the “proxy url” label within the “ENDDAT-WEBAPP Web Services” section.  
