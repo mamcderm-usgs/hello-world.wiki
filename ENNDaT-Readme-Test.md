@@ -30,7 +30,7 @@ The project requires the following JNDI variables in the context.xml. Example va
 * Select data to download and set transformation options.
 * Download data directly with URL saved from previous inquiry (optional).
 
-## ENDDAT_WEB Web Services  
+## enddat_web Web Services  
 These services are part of enddat_web project and are called by the Javascript client.  These services are all proxy services except for the Date Service.
 
 http://\<URL to Application\>/service/*  
@@ -117,7 +117,7 @@ http://\<URL to Application\>/a/service/data/*
 * use:  Date Service to handle date formatting and conversion.
 * example: 
 
-## ENDDAT-SERVICES Web Services
+## enddat-services Web Services
 These services are part of the enddat-services project and loosely coupled with enddat_web.   
 
 http://\<URL to Application\>/enddat-services/execute/*
@@ -129,7 +129,7 @@ http://\<URL to Application\>/enddat-services/retrieve/*
 http://\<URL to Application\>/enddat-services/model/*
 
 ## External Web Services
-These are services external to enddat_web and enddat-services that are called to get data about a project area, as well as, data for the selected project.  These services are listed under the “proxy url” label within the “ENDDAT_WEB Web Services” section.  
+These are services external to enddat_web and enddat-services that are called to get data about a project area, as well as, data for the selected project.  These services are listed under the “proxy url” label within the “enddat_web Web Services” section.  
 
 Additionally, this service is called to get map tiles.  
 http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/?/?/?  
