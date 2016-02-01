@@ -1,10 +1,10 @@
-# enddat_web
+# enddat_web  
 Web UI for ENDDaT
 
-## About EnDDaT
+## About EnDDaT  
 EnDDaT is a tool used to discover data from our natural environment. This tool accesses data from a variety of data sources, compiles and processes the data, and performs common transformations. The end result is that environmental data from multiple sources is sorted into a single table. See the user guide for step-by-step instructions on obtaining data, specifying transforms, and processing data.
 
-## Build instructions
+## Build instructions  
 This project has been built and deployed using maven ?, java ? and tomcat ?.
 To build the war execute the following command in the directory where you cloned the repository.
 ```
@@ -19,7 +19,7 @@ The project requires the following JNDI variables in the context.xml. Example va
 <Environment name="enddat.gdp-process-url" type="java.lang.String" value="http://cida-eros-enddatgeodev.er.usgs.gov:8080/gdp-process-wps/" override="true"/> 
 ```
 
-## Use Cases
+## Use Cases  
 * Select a project location.
 * Set bounding box for the project that indicates area used to discover data.
 * Choose data sources to discover data for the bounding area.
@@ -30,7 +30,7 @@ The project requires the following JNDI variables in the context.xml. Example va
 * Select data to download and set transformation options.
 * Download data directly with URL saved from previous inquiry (optional).
 
-## GeoServer Service
+## GeoServer Service  
 This service is called for mapping functions.  
 http://<URL to Application>/beaches-geoserver/web/  
 example  
@@ -41,10 +41,10 @@ http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/t
 example  
 http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/3/3/1
 
-## ENDDAT-WEBAPP Web Services
-These services are part of enddat-webapp project and are called by the client.  These services are all proxy services except for the Date Service.
+## ENDDAT_WEB Web Services  
+These services are part of enddat_web project and are called by the Javascript client.  These services are all proxy services except for the Date Service.
 
-http://<URL to Application>/service/*
+http://<URL to Application>/service/*  
 * use:  To get the data after the project and data sources are selected and transformations are specified.  This makes a call to the loosely coupled enddat-services, which parses the parameters and builds another service call(s) to an external service provider(s). 
 * proxy url:  http://localhost:8080/enddat-services/
 * example:  http://cida.usgs.gov/enddat/service/execute?style=tab&fill=&download=&DateFormat=Excel&beginPosition=2015-12-31&endPosition=2016-01-31&Lake=michigan&TZ=0_GMT&BeachName=&BeachLat=39.5616159&BeachLon=-105.321744&shapefile=&shapefileFeature=null&filterId=&timeInt=6&NWIS=06710385%3A00060%3A00003%21Discharge%2C+cubic+feet+per+second+Daily+Mean%3A+06710385
