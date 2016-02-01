@@ -64,7 +64,7 @@ http://\<URL to Application\>/gdp/*
 * example: 
 
 http://\<URL to Application\>/dv
-* used for:  to get NWIS daily values
+* used for:  To get NWIS daily values
 * proxy url:  http://webvastage6.er.usgs.gov/ogc-swie/dv/sos
 * example:  
 
@@ -118,7 +118,7 @@ http://\<URL to Application\>/a/service/data/*
 * example: 
 
 ## ENDDAT-SERVICES Web Services
-These services are part of the enddat-services project and loosely coupled with enddat-webapp.   
+These services are part of the enddat-services project and loosely coupled with enddat_web.   
 
 http://\<URL to Application\>/enddat-services/execute/*
 
