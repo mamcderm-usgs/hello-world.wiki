@@ -48,11 +48,13 @@ http://\<URL to Application\>/service/*
 * use:  To get the data after the project and data sources are selected and transformations are specified.  This makes a call to the loosely coupled enddat-services, which parses the parameters and builds another service call(s) to an external service provider(s). 
 * proxy url:  http://localhost:8080/enddat-services/
 * example:  http://cida.usgs.gov/enddat/service/execute?style=tab&fill=&download=&DateFormat=Excel&beginPosition=2015-12-31&endPosition=2016-01-31&Lake=michigan&TZ=0_GMT&BeachName=&BeachLat=39.5616159&BeachLon=-105.321744&shapefile=&shapefileFeature=null&filterId=&timeInt=6&NWIS=06710385%3A00060%3A00003%21Discharge%2C+cubic+feet+per+second+Daily+Mean%3A+06710385
-### http://<URL to Application>/uv
+
+http://\<URL to Application\>/uv
 * use:  To get NWIS unit values
 * proxy url:  http://webvastage6.er.usgs.gov/ogc-swie/uv/sos
-* example: 
-http://<URL to Application>/precip15
+* example:
+
+http://\<URL to Application\>/precip15
 * use:  To get 15 minute precip data from radar indicated rain models
 * proxy url:  http://gis.ncdc.noaa.gov/webservices/cdo/precip15/MapServer/WFSServer
 *example: 
