@@ -116,12 +116,12 @@ http://\<URL to Application\>/radar/*
 
 http://\<URL to Application\>/geo/*
 * use:  Something to do with shapefile...
-* proxy url:  http://localhost:8080/beaches-geoserver/
+* proxy url:  http://\<URL to Application\>/beaches-geoserver/
 * example: 
 
 http://\<URL to Application\>/geoupload/*
 * use:  Upload shapefile for radar-indicated rain data
-* proxy url:  http://localhost:8080/beaches-geoserver/
+* proxy url:  http://\<URL to Application\>/beaches-geoserver/
 * example: 
 
 http://\<URL to Application\>/a/service/data/*
@@ -143,5 +143,5 @@ http://\<URL to Application\>/enddat-services/model/*
 These are services external to enddat_web and enddat-services that are called to get data about a project area, as well as, data for the selected project.  These services are listed under the “proxy url” label within the “ENDDAT_WEB Web Services” section.  
 
 ## User Documentation
-<http://cida.usgs.gov/enddat/UserGuide.jsp>
+http://cida.usgs.gov/enddat/UserGuide.jsp
 
