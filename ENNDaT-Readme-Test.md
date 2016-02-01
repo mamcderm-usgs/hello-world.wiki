@@ -84,7 +84,7 @@ http://\<URL to Application\>/waterService/*
 * proxy url:  http://waterservices.usgs.gov/nwis/site/
 * example:  http://cida.usgs.gov/enddat/waterService/?format=rdb&bBox=-105.415605,39.489254,-105.227883,39.633977&outputDataTypeCd=iv,dv&hasDataTypeCd=iv,dv&siteType=OC,LK,ST,SP,AS,AT
 
-http://\<URL to Application\>/pcmodes
+http://\<URL to Application\>/pmcodes
 * use:  To get list of NWIS parameter codes
 * proxy url:  http://nwis.waterdata.usgs.gov/nwis/pmcodes/pmcodes
 * example:  http://cida.usgs.gov/enddat/pmcodes?radio_pm_search=param_group&pm_group=Physical&format=rdb&show=parameter_nm
