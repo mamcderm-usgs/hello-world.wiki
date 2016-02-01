@@ -33,13 +33,13 @@ The project requires the following JNDI variables in the context.xml. Example va
 ## GeoServer Service
 This service is called for mapping functions.
 
-http://<URL to Application>/beaches-geoserver/web/
-example
+http://<URL to Application>/beaches-geoserver/web/  
+example  
 http://cida.usgs.gov/enddat/geo/wfs?service=WFS&version=1.1.0&request=GetCapabilities
 
-This service is called to get map tiles.
-http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/?/?/?
-example
+This service is called to get map tiles.  
+http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/?/?/?  
+example  
 http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/3/3/1
 
 ## ENDDAT-WEBAPP Web Services
