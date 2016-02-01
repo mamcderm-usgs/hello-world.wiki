@@ -31,8 +31,7 @@ The project requires the following JNDI variables in the context.xml. Example va
 * Download data directly with URL saved from previous inquiry (optional).
 
 ## GeoServer Service
-This service is called for mapping functions.
-
+This service is called for mapping functions.  
 http://<URL to Application>/beaches-geoserver/web/  
 example  
 http://cida.usgs.gov/enddat/geo/wfs?service=WFS&version=1.1.0&request=GetCapabilities
